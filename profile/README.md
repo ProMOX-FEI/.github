@@ -13,7 +13,7 @@
 
 | Area | Research question |
 | --- | --- |
-| [Modelling](https://github.com/ProMOX-FEI/research-index/tree/main/modelling) | How can we describe a process using physical principles and experimental data? |
+| [Modelling](https://github.com/ProMOX-FEI/research-index/tree/main/modelling) | How can we use reaction kinetics, transport models and machine learning to connect molecular properties to reactor performance? |
 | [Optimization](https://github.com/ProMOX-FEI/research-index/tree/main/optimization) | Which operating conditions best meet the process objectives and constraints? |
 | [Control](https://github.com/ProMOX-FEI/research-index/tree/main/control) | How can feedback keep a process close to its target when disturbances occur? |
 | [Simulation](https://github.com/ProMOX-FEI/research-index/tree/main/simulation) | How would a change in equipment or feed conditions affect plant performance? |
