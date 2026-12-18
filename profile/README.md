@@ -1,7 +1,23 @@
-# ProMOX
+<a href="https://promox-fei.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProMOX-FEI/.github/main/profile/banner-dark.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/ProMOX-FEI/.github/main/profile/promox_letterhead.svg" alt="ProMOX — Process Modelling, Optimization, Control and Simulation">
+  </picture>
+</a>
 
-**Process Modelling, Optimization, Control and Simulation**
+**ProMOX** is a research group in the Department of Chemical Engineering at **Centro Universitário FEI** in São Bernardo do Campo, Brazil. We develop mathematical models to understand how chemical processes behave and how best to operate them.
 
-ProMOX is a research group at FEI University Center, Brazil. Its work brings together modelling, optimization, control and simulation in the study of processes and computational methods.
+[Group website](https://promox-fei.github.io/) · [Site em português](https://promox-fei.github.io/?lang=pt) · [Research index](https://github.com/ProMOX-FEI/research-index)
 
-This GitHub organization provides a home for the group's research software, reusable tools and project documentation. Explore the [research index](https://github.com/ProMOX-FEI/research-index) for projects organized by area.
+### Research areas
+
+| Area | Research question |
+| --- | --- |
+| [Modelling](https://github.com/ProMOX-FEI/research-index/tree/main/modelling) | How can we describe a process using physical principles and experimental data? |
+| [Optimization](https://github.com/ProMOX-FEI/research-index/tree/main/optimization) | Which operating conditions best meet the process objectives and constraints? |
+| [Control](https://github.com/ProMOX-FEI/research-index/tree/main/control) | How can feedback keep a process close to its target when disturbances occur? |
+| [Simulation](https://github.com/ProMOX-FEI/research-index/tree/main/simulation) | How would a change in equipment or feed conditions affect plant performance? |
+
+### The ProMOX emblem
+
+The contour lines represent a model response surface. The amber path traces the search for an optimum, and the outer loop returns the process output as feedback. [Try the interactive example](https://promox-fei.github.io/) by choosing a starting point on the plot.

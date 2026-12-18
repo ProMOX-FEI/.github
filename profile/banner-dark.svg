@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 190" width="1000" height="190">
+  <title>ProMOX — Process Modelling, Optimization, Control and Simulation</title>
+  <rect width="1000" height="190" rx="8" fill="#14253d"/>
+  <g fill="white" font-family="Segoe UI,Arial,sans-serif">
+    <text x="36" y="66" font-size="44" font-weight="300">Pro<tspan font-weight="bold">MOX</tspan></text>
+    <text x="38" y="110" font-size="25">Process Modelling, Optimization, Control and Simulation</text>
+    <text x="38" y="150" font-size="18" fill="#f2b134">Chemical Engineering Department · Centro Universitário FEI</text>
+  </g>
+  <g transform="translate(870 96) rotate(-32)" fill="none" stroke="#92b6df" stroke-width="1.5">
+    <ellipse rx="25" ry="12"/>
+    <ellipse rx="50" ry="24"/>
+    <ellipse rx="75" ry="36" opacity=".85"/>
+    <ellipse rx="100" ry="48" opacity=".7"/>
+    <ellipse rx="125" ry="60" opacity=".55"/>
+    <ellipse rx="150" ry="72" opacity=".4"/>
+    <ellipse rx="175" ry="84" opacity=".25"/>
+  </g>
+  <path d="M748 45L818 133 815 70 849 113 847 85 870 96" stroke="#f2b134" stroke-width="3" fill="none"/>
+  <g fill="#f2b134">
+    <circle cx="748" cy="45" r="5"/><circle cx="818" cy="133" r="4"/>
+    <circle cx="815" cy="70" r="4"/><circle cx="849" cy="113" r="4"/>
+    <circle cx="847" cy="85" r="4"/><circle cx="870" cy="96" r="7"/>
+  </g>
+</svg>
